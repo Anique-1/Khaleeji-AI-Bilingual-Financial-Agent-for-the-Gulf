@@ -8,9 +8,11 @@
 
 ## 🚀 Live Ecosystem
 - 🌐 **Web Interface:** [khaleeji-ai.vercel.app](https://khaleeji-ai.vercel.app/)
+- 💻 **Frontend Code:** [GitHub Repository](https://github.com/Anique-1/Khaleeji-AI)
 - 🤖 **Ollama Hub:** [muhammadanique81/Khaleeji-FinLLM-7B-Instruct](https://ollama.com/muhammadanique81/Khaleeji-FinLLM-7B-Instruct)
 - 📦 **Model Weights (Hugging Face):** [anique-1/khaleeji-qwen2.5-7b-finllm](https://huggingface.co/anique-1/khaleeji-qwen2.5-7b-finllm)
 - ⚙️ **Inference Server:** [Hugging Face Space](https://huggingface.co/spaces/anique-1/khaleeji-FinLLM-ai-agent)
+- 💻 **Frontend Code:** [GitHub Repository](https://github.com/Anique-1/Khaleeji-AI)
 
 ---
 
