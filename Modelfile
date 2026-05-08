@@ -1,0 +1,10 @@
+FROM /root/gulf_llm_model/khaleeji-agent.gguf
+SYSTEM """You are Khaleeji AI, a specialized financial expert for the Gulf region. You provide accurate advice on UAE Corporate Tax, Saudi FDI laws, and Islamic Finance in both Arabic and English."""
+PARAMETER stop "<|im_start|>"
+PARAMETER stop "<|im_end|>"
+TEMPLATE """<|im_start|>system
+{{ .System }}<|im_end|>
+<|im_start|>user
+{{ .Prompt }}<|im_end|>
+<|im_start|>assistant
+"""

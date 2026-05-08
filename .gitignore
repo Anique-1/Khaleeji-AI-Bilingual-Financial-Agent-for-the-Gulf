@@ -1,0 +1,47 @@
+# --- Heavy Model Weights & Adapters ---
+khaleeji-qwen2.5-7b-agent/
+khaleeji-qwen2.5-7b-merged/
+khaleeji-qwen2.5-7b-finllm/
+*.gguf
+*.bin
+*.pt
+*.safetensors
+
+# --- External Codebases (Keep separate repos) ---
+khaleeji-ai/
+khaleeji-FinLLM-ai-agent/
+
+# --- Private Data & Documents ---
+datasets/
+source_documents/
+scratch/
+*.jsonl
+*.csv
+*.pdf
+*.txt
+!README.md
+
+# --- SSH Keys & Security (CRITICAL) ---
+gpu_ssh_key
+gpu_ssh_key.pub
+-----BEGIN OPENSSH PRIVATE KEY-----.txt
+.env
+*.pem
+*.key
+*.pub
+
+# --- Python Environment & Cache ---
+__pycache__/
+*.pyc
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# --- Logs & Temp ---
+*.log
+persistent_training.log
+training.log
+scripts_package.zip
+multi_prompt_results.json
+multi_prompt_test.json
+khaleeji-FinLLM-ai-agent
