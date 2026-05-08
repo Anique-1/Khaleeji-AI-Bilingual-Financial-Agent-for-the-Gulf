@@ -1,6 +1,6 @@
 # 🐪 Khaleeji AI: Bilingual Financial Agent for the Gulf Region
 
-![Khaleeji AI Banner](./khaleeji%20Ai%20cover%20image.png)
+![Khaleeji AI Banner](./Khaleeji%20AI%20Cover%20Image.png)
 
 **Khaleeji AI** is a state-of-the-art, bilingual (Arabic/English) AI ecosystem designed to revolutionize financial and legal advisory in the Middle East. Built for the **AMD & LabLab AI Hackathon**, it combines a custom fine-tuned 7B parameter LLM with an autonomous agentic layer to provide high-precision insights into GCC-specific regulations.
 
