@@ -6,7 +6,7 @@ def main():
     print("    Khaleeji-FinLLM Remote SSH Training Script    ")
     print("==================================================")
     
-    remote_host = "root@134.199.192.205"  # NEW MI3110X instance
+    remote_host = "root@YOUR_GPU_IP_HERE"  # Use your AMD Cloud instance IP
     remote_dir = "/root/gulf_llm_model"
 
 
